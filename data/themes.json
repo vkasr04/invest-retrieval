@@ -1,0 +1,8 @@
+{
+"AI infrastructure": ["data center", "gpu", "gpus", "accelerator", "accelerators", "ai", "training", "capital expenditures", "capital spending", "capex", "trainium", "instinct", "azure", "cloud"],
+"Export controls": ["export", "controls", "license", "licenses", "licensing", "eccn", "restrictions", "china"],
+"Interest rates / macro": ["federal reserve", "interest rates", "rate", "rates", "inflation", "fomc", "bond yields", "federal funds"],
+"EVs": ["electric vehicle", "electric vehicles", "ev", "tesla", "clean vehicle", "battery", "automotive"],
+"Semiconductor supply": ["tsmc", "advanced node", "chips act", "manufacturing", "packaging", "supply"],
+"Energy / grid": ["electricity", "power", "grid", "utilities", "energy"]
+}

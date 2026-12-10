@@ -1,0 +1,12 @@
+[
+{"query": "nvidia data center outlook", "relevant": ["n01", "e01", "n12"]},
+{"query": "export rules on AI chips", "relevant": ["n03", "p01", "n15", "e02"]},
+{"query": "AMD guidance", "relevant": ["n02", "e02", "n12"]},
+{"query": "interest rate decision", "relevant": ["n07", "p02", "n08"]},
+{"query": "EV tax credit impact on tesla", "relevant": ["n13", "p03", "n06", "e05"]},
+{"query": "cloud capex spending", "relevant": ["n05", "e03", "e06", "e07"]},
+{"query": "apple china", "relevant": ["n04", "e04"]},
+{"query": "data center power grid", "relevant": ["n11", "p05"]},
+{"query": "export rules", "relevant": ["n03", "p01", "n15"]},
+{"query": "who makes AI chips besides nvidia", "relevant": ["n02", "n09", "e02"]}
+]

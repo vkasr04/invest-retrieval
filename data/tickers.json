@@ -1,0 +1,10 @@
+{
+"NVDA": ["nvidia", "nvda"],
+"AMD": ["amd", "advanced micro devices"],
+"AAPL": ["apple", "aapl", "iphone"],
+"MSFT": ["microsoft", "msft", "azure"],
+"TSLA": ["tesla", "tsla"],
+"AMZN": ["amazon", "amzn", "aws", "amazon web services"],
+"GOOGL": ["alphabet", "google", "googl", "gemini"],
+"TSM": ["tsmc", "taiwan semiconductor", "tsm"]
+}

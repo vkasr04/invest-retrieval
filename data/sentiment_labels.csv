@@ -1,0 +1,146 @@
+set,text,label
+sample,NVDA data center demand stays strong. Nvidia said demand for its data center GPUs remains strong as cloud providers expand AI training clusters. Management expects record revenue next quarter.,positive
+sample,AMD gains share in AI accelerators. Advanced Micro Devices reported growing orders for its Instinct accelerators from hyperscalers. Analysts see AMD gaining share in AI workloads.,positive
+sample,Export rules tighten on advanced chips. The Commerce Department expanded export controls on advanced AI chips to several countries. Chipmakers warned the rules could reduce sales in China.,negative
+sample,Apple iPhone sales slow in China. Apple saw weaker iPhone demand in China as local competitors gained ground. The company is leaning on services revenue to offset the decline.,negative
+sample,Microsoft raises AI infrastructure spending. Microsoft plans to increase capital expenditures on data centers to meet Azure AI demand. Investors worry about margins if spending keeps rising.,negative
+sample,Tesla cuts prices again. Tesla lowered prices on several models to defend market share against cheaper electric vehicles. The move may pressure automotive margins.,negative
+sample,Fed holds rates steady. The Federal Reserve kept interest rates unchanged and signaled patience on future cuts. Bond yields moved slightly lower after the decision.,neutral
+sample,"Inflation cools more than expected. Consumer price inflation came in below forecasts, raising hopes for rate cuts next year. Growth stocks rallied on the report.",positive
+sample,"Amazon expands custom AI chips. Amazon Web Services announced wider availability of its custom Trainium chips, aiming to lower AI training costs for customers and reduce reliance on Nvidia.",neutral
+sample,Alphabet cloud revenue accelerates. Google Cloud growth picked up as enterprise customers adopted Gemini models. Alphabet said cloud margins improved.,positive
+sample,Power demand from data centers rising. Utilities expect electricity demand from data centers to rise sharply this decade. Grid constraints could slow new AI facility construction.,neutral
+sample,"TSMC sees strong advanced node demand. Taiwan Semiconductor said orders for its most advanced chip processes are fully booked, driven by AI customers including Nvidia and AMD.",positive
+sample,EV tax credit changes proposed. Lawmakers proposed changes to electric vehicle tax credits that could reduce incentives for buyers. Automakers including Tesla may see weaker demand.,negative
+sample,Apple launches new Mac chips. Apple introduced new M-series chips with faster on-device AI features. Reviews praised performance and battery life.,positive
+sample,Chip stocks fall on export worries. Semiconductor shares dropped after reports of additional export restrictions. Nvidia and AMD led the decline.,negative
+sample,Celebrity chef opens new restaurant. A well known chef opened a restaurant downtown with a seasonal tasting menu. Reservations are booked for weeks.,neutral
+sample,Local team wins championship. The local basketball team won the championship in overtime. Fans celebrated in the streets.,neutral
+sample,NVDA earnings call: data center outlook. On the earnings call Nvidia guided data center revenue higher and said supply constraints are easing. Gross margin is expected to stay in the mid seventies.,positive
+sample,AMD earnings: data center segment grows. AMD reported data center segment revenue growth driven by Instinct GPUs and EPYC server CPUs. Management flagged export licensing as a risk to China sales.,positive
+sample,MSFT earnings: Azure growth. Microsoft said Azure growth was driven by AI services. Capital expenditures rose and are expected to keep rising next year.,positive
+sample,AAPL earnings: services record. Apple reported record services revenue while iPhone revenue was flat. Greater China revenue declined year over year.,neutral
+sample,TSLA earnings: margins under pressure. Tesla said automotive gross margin declined due to price cuts. Energy storage revenue grew strongly.,negative
+sample,AMZN earnings: AWS reaccelerates. Amazon said AWS growth reaccelerated on AI demand. The company raised its capital spending outlook for data centers.,positive
+sample,GOOGL earnings: cloud profit up. Alphabet reported higher Google Cloud operating income and steady search advertising growth. Capital expenditures increased for AI infrastructure.,positive
+sample,BIS interim rule on advanced computing. The Bureau of Industry and Security issued an interim final rule updating ECCN 3A090 controls on advanced computing integrated circuits and requiring licenses for certain destinations.,neutral
+sample,FOMC statement. The Federal Open Market Committee decided to maintain the target range for the federal funds rate. The Committee will continue to assess incoming data on inflation and employment.,neutral
+sample,Clean vehicle credit proposal. A proposed bill would phase down the clean vehicle tax credit for electric vehicles and tighten battery sourcing requirements.,neutral
+sample,"CHIPS Act grant update. The Commerce Department announced new CHIPS Act grants for domestic semiconductor manufacturing, including funding for advanced packaging facilities.",neutral
+sample,"Data center energy guidance. Federal energy regulators released guidance on connecting large data center loads to the grid, citing reliability concerns.",neutral
+real_dev,Federal Reserve issues FOMC statement,neutral
+real_test,Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting,neutral
+real_dev,Federal Reserve Board announces approval of application by First Bancorp,neutral
+real_test,"Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",neutral
+real_dev,Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans,neutral
+real_test,Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions,neutral
+real_dev,"Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",neutral
+real_test,Federal Reserve announces College Fed Challenge winners,neutral
+real_dev,Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances,neutral
+real_test,Federal Reserve Board issues enforcement action with former employee of First Security Bancorp,neutral
+real_dev,"Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",neutral
+real_test,AP Top Extended Financial Headlines at 12:18 a.m. EST,negative
+real_dev,AP Top Financial News at 12:18 a.m. EST,negative
+real_test,"Trump May Have Jensen Huang’s Back, but Americans Sour on Nvidia CEO, AI: Poll",negative
+real_dev,"Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",negative
+real_test,Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus,positive
+real_dev,"CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",negative
+real_test,Why Modexus Stock Soared Today,positive
+real_dev,"Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",neutral
+real_test,Nscale funding squeeze halts work on giant US data center,negative
+real_dev,"AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",neutral
+real_test,Cathie Wood makes a surprising shift from Nvidia to AMD,neutral
+real_dev,Lisa Su Makes Bold Move in AMD's Battle With Nvidia,positive
+real_test,"Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",neutral
+real_dev,Advanced Micro Devices Sees 80% Revenue Growth in 2027 Despite Tight Chip Supplies,positive
+real_test,"Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",neutral
+real_dev,AMD Stocks Rise 1.55% After Papermaster Promotion Reshapes AI and Data Center Leadership,positive
+real_test,AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?,positive
+real_dev,AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost,negative
+real_test,Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?,neutral
+real_dev,Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?,neutral
+real_test,Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal,negative
+real_dev,Apple's iPhone $250M settlement claim deadline is coming up,neutral
+real_test,Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?,neutral
+real_dev,Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?,neutral
+real_test,Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?,neutral
+real_dev,Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?,neutral
+real_test,Outage reports hit Cloudflare as bitcoin fans troll the company,negative
+real_dev,A $2 Billion Reason Why Apple Stock In Focus Today,neutral
+real_test,Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI,positive
+real_dev,Microsoft Security Shock Puts Check Point Stock In Focus,negative
+real_test,Microsoft (MSFT) Stock Dips While Market Gains: Key Facts,negative
+real_dev,Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365,neutral
+real_test,"Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027",neutral
+real_dev,"Investors are bailing on Marvell, but its CEO isn't",negative
+real_test,Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs,neutral
+real_dev,WeFetch AI Corp. Tops 100M in Monthly AI Agent Traffic,positive
+real_test,Certinia Named a Leader in IDC MarketScape for Worldwide Professional Services Automation (PSA) Agents,positive
+real_dev,Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push,neutral
+real_test,Deutsche Bank sees a SpaceX stock win in the dead Tesla deal,neutral
+real_dev,Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway,neutral
+real_test,Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?,neutral
+real_dev,Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”,negative
+real_test,"Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",neutral
+real_dev,Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars),neutral
+real_test,Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar,positive
+real_dev,Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk,negative
+real_test,Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market,negative
+real_dev,Tesla Stock’s SpaceX Premium Is Fading Fast,negative
+real_test,Amazon's latest grocery move puts Walmart and Costco on notice,positive
+real_dev,Is Amazon Stock a Buy After AWS re:Invent?,neutral
+real_test,"$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",positive
+real_dev,Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.,neutral
+real_test,"Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",positive
+real_dev,Synopsys: 3 Key Takeaways for Long-Term Investors,neutral
+real_test,Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads,neutral
+real_dev,Tech giant that warned about your passwords now sells the fix,neutral
+real_test,Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks,neutral
+real_dev,"Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",neutral
+real_test,"Anthropic Is Public, but It's Still Losing Money. This 1 Profitable AI Stock Is the Safer Way to Play 2027.",neutral
+real_dev,"BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",positive
+real_test,Musk Jealous? He Calls YouTube “the Best Dataset” for AI Training. That’s Alphabet’s Edge as Grok Imagine Gains Traction,neutral
+real_dev,Why Bitcoin Is Gaining Again,positive
+real_test,Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question,neutral
+real_dev,Billionaire Seth Klarman Trusts This Stock: Should You Buy?,neutral
+real_test,"ADBE Stock Drops 8% After-Hours As Sales Outlook Lags Expectations Amid Rising AI Rivals; Customers Want ‘Best Of Both Worlds,’ CEO Says",negative
+real_dev,BIS Interim Final Rule Restricts Remote Access to Advanced Semiconductors Through Overseas Data Centers and Imposes Additional License Requirements - Arnold & Porter,negative
+real_test,AI & Semiconductor Export Controls Compliance - Kharon,neutral
+real_dev,COMMENTARY: What's the latest with semiconductor export controls? - Reuters,neutral
+real_test,What’s the Latest with Semiconductor Export Controls? - Blank Rome LLP,neutral
+real_dev,"U.S. Congress Tightens Export Controls on AI Chips to China, Spells Them Out in NDAA - 파이낸셜뉴스",negative
+real_test,Trump acknowledges 'different views' among aides as his administration advances new limits on semiconductor exports - Yahoo Finance,negative
+real_dev,US Congress set to pass three export control bills to tighten China’s access to advanced AI computing power - 联合早报,negative
+real_test,DOC final rule places export controls on advanced semiconductors - Manufacturing Dive,negative
+real_dev,China’s Localization Drive in Semiconductors Gains Impetus from Allied Chip Export Controls - CSIS | Center for Strategic and International Studies,neutral
+real_test,SIA Statement on New Export Control Rule to Address Remote Access to Advanced Semiconductors - Semiconductor Industry Association | SIA,neutral
+real_dev,"Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",negative
+real_test,Trump fumes after failed pressure campaign on Fed interest rates - NBC News,neutral
+real_dev,Here's how the Federal Reserve's latest rate hike could affect you - PBS,neutral
+real_test,US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera,negative
+real_dev,The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR,negative
+real_test,Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC,negative
+real_dev,Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts - CBS News,negative
+real_test,"Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",negative
+real_dev,Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times,neutral
+real_test,Federal Reserve raises interest rates by quarter point to combat inflation - The Hill,negative
+real_dev,These 10 EVs have had the biggest price cuts over the past year - Electrek,neutral
+real_test,Can Korea's new EV tax credit help local makers regain ground? - The Korea Herald,neutral
+real_dev,"The $7,500 EV Tax Credit Is Gone. Which Electric Cars Still Qualify for State and Utility Incentives? - Yahoo Autos",negative
+real_test,"One year after the end of the EV tax credit, is the future still electric? - NPR",neutral
+real_dev,Colorado EV tax credit set to increase after sales plummet - Axios,neutral
+real_test,Democrats face a big question on electric vehicles - Politico,neutral
+real_dev,"A year after federal EV tax credits ended, a patchwork of state EV incentives remains - Marketplace.org",neutral
+real_test,The EV Tax Credit Could Come Back. Here's What Stands In The Way - InsideEVs,neutral
+real_dev,Hybrid sales rise while battery electric sales remain lower after tax credit expiration - U.S. Energy Information Administration (EIA) (.gov),neutral
+real_test,Used EV Tax Credit - Edmunds,neutral
+real_dev,"Trump celebrates Arizona chip boom, claiming credit the CHIPS Act earned - Arizona Mirror",neutral
+real_test,AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals - CNBC,negative
+real_dev,The Problem with Passing AI Chip Policy by Scandal - R Street Institute,neutral
+real_test,"Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires - The Motley Fool",positive
+real_dev,Micron shares jump 10% as CHIPS Act ban on share buybacks expires - Yahoo Finance,positive
+real_test,Tracking CHIPS and Science Act awards - Manufacturing Dive,neutral
+real_dev,Micron Stock Jumps 5.1% as CHIPS Act Buyback Limits Expire - PrimeXBT,positive
+real_test,US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters,negative
+real_dev,Micron stock rises as CHIPS Act buyback limits expire - StreetInsider,positive
+real_test,CHIPS Act Tax Credit: The Data Center Subsidy No One Is Talking About - Cato Institute,neutral
